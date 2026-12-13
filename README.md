@@ -73,6 +73,10 @@ Whisp needs Android 6.0 or newer.
 - Live train status uses public railway data. PNR status needs a free key that you can add in the app's live card settings.
 - Whisp is an independent app. It isn't made by or affiliated with Telegram, Meta, WhatsApp, Instagram or Google.
 
+## Source code
+
+Whisp is free software under the GNU General Public License. Each release includes the complete source code for that exact version, as a zip file next to the APK.
+
 ## Contact
 
 Questions, bugs or ideas: message the developer on Telegram, [@Thelordsixth](https://t.me/Thelordsixth).
